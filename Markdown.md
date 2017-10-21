@@ -6,10 +6,12 @@ For effective communication and maintenance, proper markdown should be used for 
 ### File Extension
 Whenever applicable, a folder should contain a README file to convey what the contents and purpose of the folder are. Markdown files can be created using the extension *.
 
-## Headers
+## Elements
+
+### Headers
 Whenever applicable, separate text into sectioned, legible chunks. Headers are defined by `# MyHeader` . Up to 6 *#* symbols may be used when defining a header, each subsequent one reducing the header size.
 
-## Collapsible Lists
+### Collapsible Lists
 When a large amount of data, such as a stack trace or list of numbers, are to be included in a markdown file, it is often preferable to put them into a collapsible list. These can be defined with as shown below:
 
 `<details>` <br/>
