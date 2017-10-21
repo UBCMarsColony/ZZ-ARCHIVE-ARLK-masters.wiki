@@ -1,3 +1,3 @@
-Welcome to the airlock-masters wiki!'
+Welcome to the airlock-masters wiki!
 
-This page was made to start the wiki, and needs updating.
+To navigate the wiki, use the side bar.
