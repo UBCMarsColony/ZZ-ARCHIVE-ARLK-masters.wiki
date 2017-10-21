@@ -9,16 +9,15 @@ Most of the MD knowledge required can be found [here](https://github.com/adam-p/
 When a large amount of data, such as a stack trace or list of numbers, are to be included in a markdown file, it is often preferable to put them into a collapsible list. These can be defined with as shown below:
 
 `<details>` <br/>
-  `<summary>List Title</summary>`<br/>
+  `<summary>Preview</summary>`<br/>
   `List Element 1 <br/>`<br/>
   `List Element 2`<br/>
 `</details>`
 
-<u>Preview<u>: 
 <details>
-  <summary>List Title</summary>
+  <summary>Preview</summary>
   List Element 1 <br/>
   List Element 2 <br/>
-</details>
+</details> <br/>
 
-Note that a collapsible list is defined as HTML element, and uses HTML tags as such. For instance, bold text is defined using <b></b> tags, italicized text is defined using <i></i> tags, and a line break is defined by using the </br> tag.
+Note that a collapsible list is defined as HTML element, and therefore uses HTML tags. For instance, bold text is defined using `<b></b>` tags, italicized text is defined using `<i></i>` tags, and a line break is defined by using the `<br/>` tag.
