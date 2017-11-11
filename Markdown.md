@@ -1,5 +1,5 @@
 # Markdown
-For effective communication and maintenance, proper markdown should be used for README files (and similar). To do this, it is vital to understand the syntax of markdown, when it doesn't apply, and some basic markdown elements.
+For effective communication and maintenance, proper markdown should be used for README files (and similar). To do this, it is vital to understand the syntax of markdown, when it does and doesn't apply, and some basic markdown elements.
 
 Most of the MD knowledge required can be found [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). However, some custom elements prove to be very useful, and are listed below.
 
