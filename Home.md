@@ -1,5 +1,3 @@
-Welcome to the airlock-masters wiki!
+Welcome to the airlock-masters wiki! <img align="right" src="artwork/ubcmc-logo-transparent_small.png">
 
 To navigate the wiki, use the side bar.
-
-![UBCMC Logo](https://github.com/UBCMarsColony/airlock-masters/blob/master/artwork/ubcmc-logo-transparent.png)
