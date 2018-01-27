@@ -3,7 +3,15 @@ For effective communication and maintenance, proper markdown should be used for 
 
 Most of the MD knowledge required can be found [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). However, some custom elements prove to be very useful, and are listed below.
 
-## Elements
+
+
+## HTML Elements
+HTML can be used in Markdown, and provides a variety of benefits to the user.
+
+### Line breaks
+HTML can force line breaks, simply by adding the line break tag, as shown below: 
+
+`</br>`
 
 ### Collapsible Lists
 When a large amount of data, such as a stack trace or list of numbers, are to be included in a markdown file, it is often preferable to put them into a collapsible list. These can be defined with as shown below:
