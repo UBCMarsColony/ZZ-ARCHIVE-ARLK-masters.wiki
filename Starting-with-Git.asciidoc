@@ -1,0 +1,42 @@
+# What is Git?
+
+<img align="right" src="https://github.com/UBCMarsColony/airlock-masters/blob/master/artwork/ubcmc-logo-transparent_small.png">
+[Git](https://git-scm.com/) is a version control system that allows for large projects to be worked on by entire teams. It manages code easily and efficiently, and is a staple of any code-focused business. Mars Colony is no exception to this - in fact, you are currently reading this on our Git Repository, hosted by GitHub!
+
+## Installing Git
+
+The first thing to do it install git on your computer. You can install the command line interface (CLI) directly from the [official website](https://git-scm.com/). If you prefer a visual approach to Git, you can install a visual Git interface like [Visual Git](https://git-scm.com/book/tr/v2/Appendix-A%3A-Git-in-Other-Environments-Graphical-Interfaces) or [TortoiseGit](https://tortoisegit.org/). 
+
+If you don't understand what was said above, install TortoiseGit. This guide will outline how to use TortoiseGit to a basic extent.
+
+## Getting Started
+
+To start using Git, we'll need to create a copy of the Mars Colony git repository (what you're on right now) on your computer. We'll refer to the actual repository as the *remote repository*, and to the copy as the *local repository*. To do this, navigate to the directory you want your repository to be located in and create a Git Clone using the associated Git Repository link found [here](https://github.com/UBCMarsColony/airlock-masters) by clicking the "Clone or Download" button. (For TortoiseGit, create a copy by right clicking in the file manager and select "Git Clone"). 
+
+If you encounter an error with this process, you might not have editing access on the repository - ask your team lead for help!
+
+
+## Some Basics
+
+Now, you have successfully created a repository! Let's outline a few useful functions that you'll be using in Git. For now, we'll worry about 4 functions: Commit, Push, Add and Pull.
+
+### Commit and Push
+Whenever you make changes to your local repository, you'll need to commit the changes to Git. Essentially, this tells git "We changed a few things, and here's what they are." Once you do this, Git updates, and this becomes the latest version of the repository. To make these changes to the remote repository, you'll have to push after committing. Once you do this, everyone will be able to see your changes!
+
+#### Commit
+To commit in TortoiseGit, right click anywhere in your repository or on the file you wish to commit, then press **Git Commit -> Master**. Once you do this, you can select which files to commit in the lower half of the dialog. In general, TortoiseGit will commit all unversioned (or changed) files, so we usually don't need to worry about this.
+
+Furthermore, every commit has an associated message that should outline what changes were made in this commit. Write a concise but clear message whenever you commit.
+
+In general, it is best to commit often and be as detailed yet concise as possible in your messages!
+
+#### Push
+Remember, *committing only affects your local repository!* To send your changes to the remote repository, we need to push. To do this in TortoiseGit, simply right-click anywhere in your local repository and navigate to **TortoiseGit>Push**. If you encounter an error in this stage, you may need to pull before pushing - see the Pull section below for more details.
+
+### Add
+Whenever you create a new file on your local repository, it won't immediately be added to the remote repository - we'll first need to **add** it. For TortoiseGit, right-click on the file and navigate to **TortoiseGit > Add** and click *commit* to add it. Once you push, it will be made available to everybody.
+
+### Pull
+To get access to changes made by other repository contributors, you need to update your local repository with the **pull** function. To do this in TortoiseGit, simply right-click anywhere in the repository and navigate to **TortoiseGit>Pull** and run it. This will bring your local repository up to date with the remote repository. 
+
+Sometimes, when trying to push, you may encounter a versioning error. This could be because you are trying to push to a newer version of the repository. Simply pull and push again to solve the problem.
