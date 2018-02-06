@@ -1,0 +1,5 @@
+# WELCOME TO MARS COLONY!
+<img align="right" src="https://github.com/UBCMarsColony/airlock-masters/blob/master/artwork/ubcmc-logo-transparent_small.png">
+
+Congratulations on being accepted to the team! UBC Mars Colony is excited to have you working on one of the most ambitious projects on campus - a project that is extremely relevant in the world today. Whether you're managing the structure of the colony, implementing intricate mechanical systems, or developing code to tie it all together, we are excited to have you alongside us on our journey.
+
