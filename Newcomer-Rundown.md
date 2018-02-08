@@ -2,7 +2,7 @@
 
 
 <img align="right" src="https://github.com/UBCMarsColony/airlock-masters/blob/master/artwork/ubcmc-logo-transparent_small.png">
-Congratulations on being accepted to the team! UBC Mars Colony is excited to have you working on one of the most ambitious projects on campus - a project that is extremely relevant in the world today. On the electrical team, you
+Congratulations on being accepted to the team! UBC Mars Colony is excited to have you working on one of the most ambitious projects on campus - a project that is extremely relevant in the world today. We hope your time on the team is spent with eagerness and enjoyment!
 
 ## What will I be doing?
 
