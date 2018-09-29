@@ -1,17 +1,18 @@
 # What is Git?
 
-<img align="right" src="https://github.com/UBCMarsColony/airlock-masters/blob/master/artwork/ubcmc-logo-transparent_small.png">
-[Git](https://git-scm.com/) is a version control system that allows for large projects to be worked on by entire teams. It manages code easily and efficiently, and is a staple of any code-focused business. Mars Colony is no exception to this - in fact, you are currently reading this on our Git Repository, hosted by GitHub!
+image::https://github.com/UBCMarsColony/airlock-masters/blob/master/artwork/ubcmc-logo-transparent_small.png"[UBC Mars Colony]
+
+https://git-scm.com/[Git] is a version control system that allows for large projects to be worked on by entire teams. It manages code easily and efficiently, and is a staple of any code-focused business. Mars Colony is no exception to this - in fact, you are currently reading this on our Git Repository, hosted by GitHub!
 
 ## Installing Git
 
-The first thing to do it install git on your computer. You can install the command line interface (CLI) directly from the [official website](https://git-scm.com/). If you prefer a visual approach to Git, you can install a visual Git interface like [Visual Git](https://git-scm.com/book/tr/v2/Appendix-A%3A-Git-in-Other-Environments-Graphical-Interfaces) or [TortoiseGit](https://tortoisegit.org/). 
+The first thing to do it install git on your computer. You can install the command line interface (CLI) directly from the https://git-scm.com/:[official website]. If you prefer a visual approach to Git, you can install a visual Git interface like https://git-scm.com/book/tr/v2/Appendix-A%3A-Git-in-Other-Environments-Graphical-Interfaces:[Visual Git] or https://tortoisegit.org/:[TortoiseGit]. 
 
 If you don't understand what was said above, install TortoiseGit. This guide will outline how to use TortoiseGit to a basic extent.
 
 ## Getting Started
 
-To start using Git, we'll need to create a copy of the Mars Colony git repository (what you're on right now) on your computer. We'll refer to the actual repository as the *remote repository*, and to the copy as the *local repository*. To do this, navigate to the directory you want your repository to be located in and create a Git Clone using the associated Git Repository link found [here](https://github.com/UBCMarsColony/airlock-masters) by clicking the "Clone or Download" button. (For TortoiseGit, create a copy by right clicking in the file manager and select "Git Clone"). 
+To start using Git, we'll need to create a copy of the Mars Colony git repository (what you're on right now) on your computer. We'll refer to the actual repository as the *remote repository*, and to the copy as the *local repository*. To do this, navigate to the directory you want your repository to be located in and create a Git Clone using the associated Git Repository link found https://github.com/UBCMarsColony/airlock-masters:[here] by clicking the "Clone or Download" button. (For TortoiseGit, create a copy by right clicking in the file manager and select "Git Clone"). 
 
 If you encounter an error with this process, you might not have editing access on the repository - ask your team lead for help!
 
