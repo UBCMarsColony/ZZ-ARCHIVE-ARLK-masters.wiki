@@ -1,4 +1,4 @@
-To enable data transfer between the airlock mainframe (Raspberry Pi) and microcontrollers (Arduino), inter-integrated circuits (I2C) is used as a communication protocol. This saves on wire space over alternatives like SPI and gives the Pi access and control over microcontrollers.
+To enable data transfer between the airlock mainframe (Raspberry Pi) and microcontrollers (Arduino), [inter-integrated circuits (I2C)](https://i2c.info/) is used as a communication protocol. This saves on wire space over alternatives like SPI and gives the Pi access and control over microcontrollers.
 
 To transfer data, a standardized protocol is implemented as shown below:
 
@@ -7,8 +7,11 @@ To transfer data, a standardized protocol is implemented as shown below:
 | 0x01 |   0x05  |   0x00 |0x01089E74|
 
 **Action**: Denotes the type of message.
+
 **Procedure**: Identifies the procedure to be carried out, and the associated data
+
 **Priority**: Flag to denote if the message is a high-priority message (0x00 is low; 0x01 is high)
+
 **Data**: Any data that needs to accompany the procedure. Can be up to twenty-nine bytes.
 
 ### Future Iterations
