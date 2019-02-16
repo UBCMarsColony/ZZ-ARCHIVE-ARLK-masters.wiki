@@ -1,6 +1,6 @@
 # Newcomer Resources
 
-[[_New Member Resources.Airlock Project Overview]]
+[[Airlock Project Overview]]
 
 [[Starting With Git]]
 
