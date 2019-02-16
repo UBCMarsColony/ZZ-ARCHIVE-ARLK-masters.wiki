@@ -14,7 +14,7 @@ To transfer data, a standardized protocol is implemented as shown below:
 
 **Data**: Any data that needs to accompany the procedure. Can be up to twenty-nine bytes.
 
-### Future Iterations
+## Future Iterations
 
 #### Action Vs. Length
 Because the action byte is generally irrelevant and can be foregone in favor of exclusively using procedure, it may be desirable to replace it with a length attribute which contains the number of bytes in the message. This may be useful for rapidity of message interpreting, and may identify errors in format.
