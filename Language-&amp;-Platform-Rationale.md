@@ -1,0 +1,12 @@
+### Embedded and Single-Function Systems
+
+For embedded systems and single-function systems, we required a powerful and robust language that would enable the intelligent implementation of several systems, while still being quick enough to run such systems at an extremely reliable level. Additionally, due to budget constraints, modularity and affordability of such systems is paramount to sustainably developing future systems. Finally, as the design team aims to educate engineering students, a language with real-world application is highly desirable.
+
+The best solution to these design constraints seems to be the Arduino platform, with code written in C/C++. The Arduino platform is extremely cost-efficient, yet scaleable and extensible. Their inherently modular design complements UBC Mars Colony's ever-changing implementations, making them sustainable from both a maintenance and budget perspective. C/C++ is also a very common language in a variety of engineering systems, making it an ideal language to teach engineering students.
+
+
+### Overhead Management and Communication Systems
+
+The "main" system in a UBC Mars Colony module has many requirements. It must primarily be maintainable, including being readable and writable, extensible into the future, simple to scale, yet robust and varied in capability. It must also be a conduit for user-interfacing, as it will likely be the system that astronauts will interact with. The must be also be computationally capable to ensure safety in communication and management.
+
+The best solution to these design constraints seems to be the Raspberry Pi platform, with code written in Python. The Raspberry Pi platform is highly versatile and computationally robust, enabling rich embedded system management and communication capability through its variety of GPIO and software. The Raspbian OS' integrated UI enables user interfaces to be created and implemented with ease. Python, with it's syntactical simplicity and extensive toolset, is an excellent choice for data manipulation and communication with it's various subsystems. Furthermore, it is a largely maintainable language, especially if the design choices around the system are well-discussed and implemented.
