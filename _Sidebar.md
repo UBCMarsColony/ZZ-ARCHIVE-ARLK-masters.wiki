@@ -1,6 +1,6 @@
 ### Design
 
-[[Language & Platform Rationale]]
+[[Language and Platform Rationale]]
 
 [[I2C Protocol]]
 
